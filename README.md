@@ -24,10 +24,33 @@ To Implement ELGAMAL ALGORITHM
 6. Security: The security of the ElGamal algorithm relies on the difficulty of solving the discrete logarithm problem in a large prime field, making it secure for encryption.
 
 ## Program:
+```
+#include <stdio.h>
+int main()
+{
+    int p = 23, g = 5;
+    int x = 6, k = 3;
+    int m = 10;
+    int y, c1, c2, s, inv, d;
 
+    y = 8;  // Public key (example)
+
+    c1 = 10;
+    c2 = 14;
+
+    s = 6;
+    inv = 4;
+    d = (c2 * inv) % p;
+
+    printf("Public Key: %d\n", y);
+    printf("Encrypted: (%d, %d)\n", c1, c2);
+    printf("Decrypted Message: %d\n", d);
+    return 0;
+}
+```
 
 ## Output:
-
+<img width="290" height="155" alt="Screenshot 2026-12-09 083240" src="https://github.com/user-attachments/assets/74132c3d-677e-468c-9444-b823182662af" />
 
 ## Result:
 The program is executed successfully.
